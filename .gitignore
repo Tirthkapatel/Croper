@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Secrets — real values live in Vercel project settings, never in git
+.env
+.env.*
+!.env.example
+*service-account*.json
+
+# Local files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
